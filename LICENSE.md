@@ -1,6 +1,6 @@
 # Licença de demonstração
 
-© 2026 Frederico Humberto Frossard de Lima (Fred Lima). Todos os direitos reservados.
+© 2026 Frederico Humberto Frossard de Lima (Frederico Lima). Todos os direitos reservados.
 
 Os aplicativos, os textos, as narrações, as imagens, os vídeos e o código desta apresentação são uma demonstração. Estar em um endereço público não os torna livres para uso.
 
@@ -16,7 +16,7 @@ Os aplicativos, os textos, as narrações, as imagens, os vídeos e o código de
 - Alterar, traduzir ou criar outro trabalho a partir deste.
 - Extrair e reutilizar partes, como código, cenas 3D, textos, narrações e imagens.
 
-Para licenciar, fale com Fred Lima. Cada licença define o que pode ser usado, por quem, onde e por quanto tempo.
+Para licenciar, fale com Frederico Lima. Cada licença define o que pode ser usado, por quem, onde e por quanto tempo.
 
 ## Materiais de terceiros
 
